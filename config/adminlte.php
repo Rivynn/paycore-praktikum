@@ -321,6 +321,11 @@ return [
             'route' => 'admin.users.index',
             'icon' => 'fas fa-fw fa-user',
         ],
+        [
+            'text' => 'Jabatan',
+            'route' => 'admin.positions.index',
+            'icon' => 'fas fa-fw fa-star'
+        ],
         ['header' => 'account_settings'],
         [
             'text' => 'profile',

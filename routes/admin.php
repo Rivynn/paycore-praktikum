@@ -5,6 +5,21 @@ use Illuminate\Support\Facades\Route;
 
 
 Route::resource("users", 'UserController');
+
+Route::get('positions/chart', 'PositionController@chart')
+    ->name('positions.chart');
+
+Route::get('positions/chart/data', 'PositionController@chartData')
+    ->name('positions.chart.data');
+Route::get("positions/export/excel", "PositionController@exportExcel")
+    ->name("positions.export.excel");
+
+Route::resource("positions", "PositionController");
+
+Route::get('positions/print/pdf', 'PositionController@printPdf')
+    ->name('positions.print.pdf');
+
+
 //Route::get("/users", 'UserController@index')
 //    ->name("users.index");
 //
